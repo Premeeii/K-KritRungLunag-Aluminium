@@ -1,0 +1,103 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 40px;
+  background-color: #1f2933;
+  /* เทาเข้ม */
+  color: #ffffff;
+}
+
+.nav-logo {
+  display: flex;
+  flex-direction: column;
+  /* ทำให้ขึ้นบรรทัดใหม่ */
+  font-size: 22px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.nav-logo span {
+  color: #f59e0b;
+  /* สีส้มอลูมิเนียม */
+}
+
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 24px;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+  color: #f59e0b;
+}
+
+.nav-text {
+  font-weight: bold;
+}
+
+/* --- 📱 แก้ไขเฉพาะส่วนมือถือ (425px) --- */
+@media (max-width: 425px) {
+  .navbar {
+    flex-direction: column; /* เรียงแนวตั้ง: โลโก้อยู่บน เมนูอยู่ล่าง */
+    align-items: center;    /* ✅ จัดทุกอย่าง (รวมทั้งโลโก้และเมนู) ให้อยู่กึ่งกลางแนวตั้ง */
+    padding: 15px 20px;
+    gap: 15px;
+  }
+
+  .nav-logo {
+    width: 100%;            /* ให้กล่องโลโก้กว้างเต็มจอ */
+    display: flex;          /* ใช้ Flexbox */
+    justify-content: center; /* ✅ สั่งให้เนื้อหาข้างใน (รูปโลโก้) อยู่ตรงกลางแนวนอน */
+  }
+
+  /* ปรับขนาดรูปโลโก้ */
+  .nav-logo img {
+    width: 180px !important; 
+    height: auto;
+  }
+
+  .nav-menu {
+    width: 100%;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 0;
+  }
+
+  .nav-menu a {
+    font-size: 14px;
+  }
+}
+
+/* --- 📱 สำหรับ Tablet (768px) --- */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 16px 25px;
+    /* ลด Padding ด้านข้างลง (จาก 40px เหลือ 25px) */
+  }
+
+  /* ปรับขนาดโลโก้ให้เล็กลงหน่อย ให้สมดุลกับหน้าจอ Tablet */
+  .nav-logo img {
+    width: 200px !important;
+    /* ลดจาก 250px -> 200px */
+  }
+
+  .nav-menu {
+    gap: 15px;
+    /* บีบระยะห่างระหว่างเมนูให้ชิดกันมากขึ้น (จาก 24px) */
+  }
+
+  .nav-menu a {
+    font-size: 15px;
+    /* ลดขนาดตัวอักษรลงนิดเดียว (จาก 16px) */
+  }
+}

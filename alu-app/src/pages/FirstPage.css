@@ -1,0 +1,81 @@
+.firstpage {
+  width: 100%;
+}
+
+.home-header {
+  height: 280px;
+}
+
+/* โครงสร้างสไลด์ */
+.slide {
+  height: 250px;
+  max-width: 1500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.content {
+  margin: auto;
+  padding: 0 20px;
+  margin-bottom: 10px;
+}
+
+/* สไลด์ 1 */
+.slide-dark {
+  background: #2E3D4B;
+  color: white;
+}
+
+.slide-dark span {
+  color: #fbbf24;
+}
+
+/* สไลด์ 2 */
+.slide-blue {
+  background: #2E3D4B;
+  color: white;
+}
+
+/* สไลด์ 3 */
+.slide-light {
+  background: #2E3D4B;
+  color: #1f2937;
+}
+
+/* pagination dots */
+.swiper-pagination-bullet {
+  background: #94a3b8;
+}
+
+.swiper-pagination-bullet-active {
+  background: #38bdf8;
+}
+
+.image {
+  width: 25%;
+  border-radius: 50px;
+}
+
+.text {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 20px;
+}
+
+.text h1 {
+  color: #000;
+  font-size: 30px;
+  margin-left: 80px;
+}
+
+.text span {
+  color: #4D4B4B;
+  margin-left: 80px;
+  font-weight: bold;
+  font-size: 18px;
+  display: flex;
+  flex-direction: row;
+}

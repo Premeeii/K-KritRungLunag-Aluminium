@@ -1,0 +1,58 @@
+.footer {
+  background-color: #1f2933;
+  color: #d1d5db;
+  padding: 30px 40px 20px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.footer-logo {
+  width: 200px;
+  margin-top: 50px;
+}
+
+.footer-company {
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.footer-desc {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-section h4 {
+  color: #f59e0b;
+  margin-bottom: 12px;
+}
+
+.footer-section p,
+.footer-section li {
+  font-size: 14px;
+  margin-bottom: 8px;
+  list-style: none;
+}
+
+.footer-section ul {
+  padding: 0;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #374151;
+  padding-top: 16px;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+@media (max-width: 425px) {
+  .footer{
+    width: 120%;
+  }
+}

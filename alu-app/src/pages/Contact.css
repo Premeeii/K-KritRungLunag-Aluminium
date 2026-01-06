@@ -1,0 +1,193 @@
+/* --- ส่วนโครงสร้างหลัก --- */
+.contact {
+  width: 100%;
+  font-family: 'Sarabun', sans-serif;
+}
+
+.content {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box; /* สำคัญ: เพื่อให้ padding ไม่ดัน width */
+}
+
+/* --- Header Section --- */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(to top, #586e85, #1f2933);
+  margin-bottom: 20px;
+  overflow: hidden; /* กันภาพล้น */
+}
+
+.header-pic {
+  height: 190px;
+  object-fit: contain;
+  opacity: 0.5;
+}
+
+.header-text {
+  text-align: right;
+  padding-right: 60px;
+}
+
+.header-en {
+  margin: 0;
+  color: #fff;
+  font-size: 80px;
+  line-height: 1.1;
+}
+
+.header-th {
+  margin: 5px 0 0;
+  color: #fff;
+  font-size: 70px;
+}
+
+/* 📱 Mobile Header Fixes */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column; /* เรียงแนวตั้ง */
+    text-align: center;
+    padding-bottom: 20px;
+  }
+
+  .header-pic {
+    height: 0px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+  }
+
+  .header-text {
+    text-align: center;
+    padding-right: 0; /* เอา padding ขวาออก */
+    width: 100%;
+  }
+
+  /* ลดขนาดฟอนต์หัวข้อ */
+  .header-en { font-size: 42px; }
+  .header-th { font-size: 36px; }
+}
+
+/* --- Location Section --- */
+.location {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 0;
+}
+
+.location-img {
+  width: 80px; /* กำหนดขนาด icon ให้ชัดเจน */
+  height: auto;
+}
+
+.location h1 {
+  font-size: 32px; /* ปรับขนาดมาตรฐาน */
+  margin: 5px 0;
+}
+
+/* 📱 Mobile Location Fixes */
+@media (max-width: 768px) {
+  .location {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .location h1 {
+    font-size: 20px; /* ลดขนาดที่อยู่ให้ไม่อัดแน่นเกินไป */
+    word-break: break-word; /* ตัดคำถ้าที่อยู่ยาวเกิน */
+  }
+
+  .location-img {
+    width: 60px;
+    margin-bottom: 10px;
+  }
+}
+
+.line {
+  margin-top: 15px;
+  margin-bottom: 40px;
+  width: 100%;
+  height: 5px;
+  background-color: #2A3E52;
+  border-radius: 2px;
+}
+
+/* --- Content 2 (Map & Place Box) --- */
+.content-2 {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 200px;
+  margin-bottom: 40px;
+}
+
+/* ควบคุม iframe แผนที่ผ่าน CSS แทน */
+.content-2 iframe {
+  width: 100%; /* ให้ยืดตาม Grid */
+  height: 550px;
+  border-radius: 10px;
+}
+
+.place-box {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-left: -150px; /* ค่าเดิมสำหรับ Desktop */
+  z-index: 2; /* ดันให้ลอยเหนือแผนที่นิดหน่อยถ้าซ้อนทับ */
+}
+
+.place-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  background: rgba(255,255,255,0.8); /* เฟิ่มพื้นหลังนิดหน่อยให้อ่านง่าย */
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.place-link a {
+  color: #000;
+  text-decoration: none;
+  word-break: break-all; /* ป้องกันลิงก์ยาวทะลุจอ */
+}
+
+.place-img {
+  width: 80%;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* เพิ่มเงาให้ดูมีมิติ */
+}
+
+/* 📱 Mobile Content-2 Fixes (จุดสำคัญสุด) */
+@media (max-width: 768px) {
+  .content-2 {
+    grid-template-columns: 1fr; /* เปลี่ยนเป็น 1 คอลัมน์ */
+    gap: 40px;
+  }
+
+  /* ปรับความสูงแผนที่ในมือถือไม่ให้กินที่เกินไป */
+  .content-2 iframe {
+    height: 450px; 
+  }
+
+  /* 🔴 แก้ไขจุดที่ทำให้พัง: Reset Margin */
+  .place-box {
+    margin-left: 0; 
+    align-items: center; /* จัดรูปกึ่งกลาง */
+  }
+
+  .place-img {
+    width: 100%; /* รูปเต็มจอ */
+    max-width: 400px; 
+  }
+  
+  .place-link {
+    flex-direction: column; /* ลิงก์เรียงแนวตั้ง */
+    text-align: center;
+  }
+
+  
+}

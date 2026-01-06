@@ -1,0 +1,75 @@
+.services {
+  width: 100%;
+}
+
+/* Hero */
+.services-hero {
+  background: linear-gradient(135deg, #586e85, #111827);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.services-hero h1 {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.services-hero p {
+  font-size: 18px;
+  color: #d1d5db;
+}
+
+/* Service Cards */
+.services-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  padding: 60px 40px;
+  background-color: #f9fafb;
+}
+
+.service-card {
+  background: white;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+}
+
+.service-card h3 {
+  color: #f59e0b;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  color: #374151;
+  line-height: 1.6;
+}
+
+/* CTA */
+.services-cta {
+  background-color: #1f2933;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.services-cta button {
+  margin-top: 20px;
+  padding: 14px 32px;
+  font-size: 16px;
+  border-radius: 8px;
+  background-color: #f59e0b;
+  color: #1f2933;
+  border: none;
+  cursor: pointer;
+}
+
+.services-cta button:hover {
+  background-color: #d97706;
+}
